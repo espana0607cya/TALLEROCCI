@@ -382,6 +382,11 @@ docker start ecored-container
 
 Vuelve a abrir http://localhost:8080 y comprueba que los registros continúan disponibles.
 
+<img width="1299" height="735" alt="image" src="https://github.com/user-attachments/assets/cebf85ff-58aa-4a87-8723-699d35fe51ab" />
+//Dimos de baja a la pagina 
+<img width="1283" height="731" alt="image" src="https://github.com/user-attachments/assets/29bc8766-824c-46d6-8cac-63711585b486" />
+
+
 ## Reto y entregable
 
 Graba un video de máximo cinco minutos mostrando las tablas, la prueba desde VS Code, el Dockerfile, la imagen y el contenedor en Docker Desktop, y el registro de una nueva empresa y un material con su verificación en Oracle. Explica por qué los registros permanecen al reiniciar el contenedor y cómo se relacionan las tablas. No muestres credenciales.
