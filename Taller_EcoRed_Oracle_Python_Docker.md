@@ -161,6 +161,8 @@ WHERE table_name IN ('EMPRESAS', 'MATERIALES');
 ## Fase 2. Clonar el código fuente
 
 ### Paso 2.1. Clonar el repositorio
+<img width="1341" height="753" alt="image" src="https://github.com/user-attachments/assets/365a8d6e-e121-4c96-8871-b794ac8c2410" />
+//Clone el repositorio del profesor y cambia la ultima parte de PY y Docker a MI NOMBRE 
 
 En PowerShell (terminal de VS Code), una vez publicado por el docente:
 
