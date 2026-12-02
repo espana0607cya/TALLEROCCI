@@ -194,7 +194,7 @@ ecored-oracle/
 <img width="1342" height="726" alt="image" src="https://github.com/user-attachments/assets/4583ed5f-a530-41d1-963d-4a8baf9baa3a" />
 <img width="1241" height="581" alt="image" src="https://github.com/user-attachments/assets/06c7315c-522b-48fa-8025-56e52ca07d7d" />
 <img width="1295" height="733" alt="image" src="https://github.com/user-attachments/assets/cdd33a74-74df-4270-85da-9ed4bc14bb44" />
-//Saque los dcn de oracle para ponerlos en el archivo env, adicionalmente agrege la contraseña 
+//Saque los dsn de oracle para ponerlos en el archivo env, adicionalmente agrege la contraseña 
 
 ### Paso 3.1. Obtener la cadena de conexión
 
@@ -215,6 +215,9 @@ DB_DSN=REEMPLAZAR_CON_CADENA_TLS
 ```
 
 Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa la contraseña del usuario ECORED, no la de ADMIN. No publiques `.env` ni lo muestres en el video.
+
+<img width="1304" height="725" alt="image" src="https://github.com/user-attachments/assets/98323fd5-a15b-4d58-b0d5-771ae71e592e" />
+//Cambie información en .env y agregue informacion de oracle
 
 ## Fase 4. Ejecutar y probar desde VS Code
 
