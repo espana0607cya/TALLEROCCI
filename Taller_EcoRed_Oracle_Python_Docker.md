@@ -310,6 +310,14 @@ JOIN materiales m ON e.id_empresa = m.id_empresa;
 
 Detén el backend con `Ctrl+C`.
 
+<img width="1291" height="732" alt="image" src="https://github.com/user-attachments/assets/e3355ff2-9014-4832-876b-1f23d672d4f6" />
+//COMPROBAMOS LAS EMPRESAS
+<img width="1327" height="723" alt="image" src="https://github.com/user-attachments/assets/c4354104-0a08-47e6-8eb8-bdbf0689208a" />
+//COMPROBAMOS MATERIALES
+
+<img width="1320" height="725" alt="image" src="https://github.com/user-attachments/assets/43be0167-bb9b-4895-97cd-0d7143c0a879" />
+//COMPROBAMOS RELACION ENTRE TABLAS
+
 ## Fase 5. Construir y ejecutar el contenedor Docker
 
 ### Paso 5.1. Crear el Dockerfile
