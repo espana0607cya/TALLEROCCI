@@ -351,6 +351,9 @@ docker images
 <img width="1316" height="734" alt="image" src="https://github.com/user-attachments/assets/08c5b1c0-1507-4f76-9677-93f5a10bdc13" />
 //Ejecucion primer comando
 
+<img width="1316" height="727" alt="image" src="https://github.com/user-attachments/assets/e4af5767-0499-4820-baaf-02947763d9cd" />
+//Ejecucion segundo comando 
+
 En **Images** comprueba que aparezca `ecored-oracle:v1`.
 
 ### Paso 5.3. Ejecutar el contenedor
