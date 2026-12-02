@@ -231,6 +231,9 @@ py -3.12 -m venv .venv
 <img width="1321" height="731" alt="image" src="https://github.com/user-attachments/assets/8dbbb021-3335-475d-b986-363a55e7cd4a" />
 //Se creo gracias al comando la carpeta .venv
 
+<img width="1328" height="742" alt="image" src="https://github.com/user-attachments/assets/5c8608c0-55d9-4b2f-9808-03615876e7e6" />
+//Se instalaron las dependencias correctamente en la terminal con el comando agregado 
+
 
 ### Paso 4.2. Ejecutar el backend
 
