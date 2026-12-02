@@ -337,6 +337,9 @@ CMD ["python", "app.py"]
 
 `FROM` selecciona Python, `WORKDIR` establece la carpeta de trabajo, `COPY` copia archivos, `RUN` instala dependencias, `EXPOSE` documenta el puerto y `CMD` inicia el backend.
 
+
+<img width="1327" height="739" alt="image" src="https://github.com/user-attachments/assets/ccb9c1e2-6323-4ee1-9f3a-bb8569c325cf" />
+//Creamos carpeta Docker con los comandos
 ### Paso 5.2. Construir la imagen
 
 Abre Docker Desktop y ejecuta en la terminal:
