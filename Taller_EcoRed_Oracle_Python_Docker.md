@@ -287,6 +287,10 @@ En Materiales registra:
 
 Pulsa **Guardar publicación**.
 
+<img width="1291" height="732" alt="image" src="https://github.com/user-attachments/assets/8845651d-8bc9-41f6-abdf-31e0f52b61f2" />
+<img width="1324" height="734" alt="image" src="https://github.com/user-attachments/assets/9fe7624d-c42c-47dd-8d1b-58908b694ba8" />
+//Agregamos datos de materiales y pulsamos guardar (se guardo correctamente)
+
 ### Paso 4.5. Verificar la información en Oracle
 
 En Database Actions, ingresa con ECORED y ejecuta:
