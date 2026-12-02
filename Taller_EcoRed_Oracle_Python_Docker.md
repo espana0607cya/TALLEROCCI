@@ -270,6 +270,9 @@ Pulsa **Guardar empresa**.
 <img width="1320" height="729" alt="image" src="https://github.com/user-attachments/assets/be4d3b45-d1c9-4bf7-ac95-c74cda692485" />
 //Registre la empresa y guardamos
 
+<img width="1298" height="723" alt="image" src="https://github.com/user-attachments/assets/c16f6c31-5738-44d1-bee3-f668d72f5870" />
+//Registramos otra empresa
+
 ### Paso 4.4. Registrar un material
 
 En Materiales registra:
