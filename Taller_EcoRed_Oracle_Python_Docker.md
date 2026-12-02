@@ -348,6 +348,8 @@ Abre Docker Desktop y ejecuta en la terminal:
 docker build -t ecored-oracle:v1 .
 docker images
 ```
+<img width="1316" height="734" alt="image" src="https://github.com/user-attachments/assets/08c5b1c0-1507-4f76-9677-93f5a10bdc13" />
+//Ejecucion primer comando
 
 En **Images** comprueba que aparezca `ecored-oracle:v1`.
 
