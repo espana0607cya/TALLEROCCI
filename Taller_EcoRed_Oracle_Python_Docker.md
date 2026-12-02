@@ -370,6 +370,9 @@ docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env eco
 
 Abre http://localhost:8080. Ingresa con el acceso simulado, comprueba los registros existentes y registra otra empresa y otro material. Verifica los nuevos datos en Oracle con las consultas del paso 4.5.
 
+<img width="1331" height="723" alt="image" src="https://github.com/user-attachments/assets/8dba8643-4a6e-4247-b225-260bf6a1dade" />
+//COMPROBAMOS LA APLICACION 
+
 ### Paso 5.5. Comprobar la persistencia de los datos
 
 ```powershell
