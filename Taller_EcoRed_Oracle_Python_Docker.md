@@ -267,6 +267,9 @@ Abre http://localhost:5000, utiliza el acceso simulado y registra:
 
 Pulsa **Guardar empresa**.
 
+<img width="1320" height="729" alt="image" src="https://github.com/user-attachments/assets/be4d3b45-d1c9-4bf7-ac95-c74cda692485" />
+//Registre la empresa y guardamos
+
 ### Paso 4.4. Registrar un material
 
 En Materiales registra:
