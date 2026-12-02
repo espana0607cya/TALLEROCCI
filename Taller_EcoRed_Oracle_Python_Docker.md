@@ -241,6 +241,8 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe app.py
 ```
 
+<img width="1335" height="736" alt="image" src="https://github.com/user-attachments/assets/8c948c1e-8a6e-4ee2-8cbc-51edd80502d7" />
+//Ejecute en el backend, proximo pantallazo ver resultado 
 Abre http://localhost:5000/api/estado. El resultado esperado es:
 
 ```json
