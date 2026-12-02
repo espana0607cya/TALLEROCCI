@@ -251,6 +251,9 @@ Abre http://localhost:5000/api/estado. El resultado esperado es:
 
 Si falla, verifica la IP autorizada, el estado Available, la cadena TLS y las credenciales.
 
+<img width="1320" height="728" alt="image" src="https://github.com/user-attachments/assets/97623dd9-b5b5-480e-ba3b-18441d6860f0" />
+// LA IP funciona bien y ahora agregamos los datos para el ejemplo en SQL
+
 ### Paso 4.3. Registrar una empresa
 
 Abre http://localhost:5000, utiliza el acceso simulado y registra:
