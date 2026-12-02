@@ -191,6 +191,11 @@ ecored-oracle/
 
 ## Fase 3. Configurar la conexión a Oracle
 
+<img width="1342" height="726" alt="image" src="https://github.com/user-attachments/assets/4583ed5f-a530-41d1-963d-4a8baf9baa3a" />
+<img width="1241" height="581" alt="image" src="https://github.com/user-attachments/assets/06c7315c-522b-48fa-8025-56e52ca07d7d" />
+<img width="1295" height="733" alt="image" src="https://github.com/user-attachments/assets/cdd33a74-74df-4270-85da-9ed4bc14bb44" />
+//Saque los dcn de oracle para ponerlos en el archivo env, adicionalmente agrege la contraseña 
+
 ### Paso 3.1. Obtener la cadena de conexión
 
 En la instancia de OCI, selecciona **Database connection**. En **TLS authentication**, selecciona **TLS** (no Mutual TLS). Copia la cadena completa del servicio `ecored_low` (o el servicio LOW mostrado por OCI), sin el nombre del alias ni el signo igual que lo separa del descriptor. Debe ser el descriptor que empieza por `(description=`. No necesitas descargar un wallet.
